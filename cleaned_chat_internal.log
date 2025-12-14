@@ -1,0 +1,4 @@
+[2025-01-10 09:22:11] user=aldi-wiyanto    action=login    status=ok
+[2025-01-10 09:22:12] user=budi-santoso    action=sendmsg  status=ok
+[2025-01-10 09:22:15] user=aldi-wiyanto    action=sendmsg  status=ok
+[2025-01-10 09:22:20] user=elon-musk       action=logout   status=ok
